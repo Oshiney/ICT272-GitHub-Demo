@@ -1,3 +1,6 @@
+// Second update for Task 5
+// ICT272 GitHub activity demo program
+
 #include <iostream>
 #include <string>
 using namespace std;
@@ -7,6 +10,10 @@ int main() {
     double mark1, mark2, mark3;
 
     cout << "=== ICT272 GitHub Demo Program ===" << endl;
+
+    // Task 5 new line
+    cout << "This is my second update for the GitHub activity." << endl;
+
     cout << "Enter your name: ";
     getline(cin, name);
 
@@ -24,11 +31,15 @@ int main() {
     cout << "\nHello, " << name << "!" << endl;
     cout << "Your average mark is: " << average << endl;
 
+    // Updated in Task 4
     if (average >= 50) {
-        cout << "Result: PASS 🎉" << endl;
+        cout << "Result: PASS - Well done!" << endl;
     } else {
-        cout << "Result: FAIL 😢" << endl;
+        cout << "Result: FAIL - Please try again." << endl;
     }
+
+    // Task 5 new line at the end
+    cout << "Thank you for using the program!" << endl;
 
     return 0;
 }
